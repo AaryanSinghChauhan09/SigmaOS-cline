@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-cline"
+version = "0.1.0"
+category = "tools"
+description = "AI-powered code editor integration for SigmaOS"
