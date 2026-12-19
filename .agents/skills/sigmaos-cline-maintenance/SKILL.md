@@ -1,6 +1,6 @@
 ---
 name: sigmaos-cline-maintenance
-description: Maintain SigmaOS-cline (system): AI-powered code editor integration for SigmaOS
+description: "Maintain SigmaOS-cline (system): AI-powered code editor integration for SigmaOS"
 ---
 
 # SigmaOS-cline Maintenance & Parity Skill
