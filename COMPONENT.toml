@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-cline"
 version = "0.1.0"
-category = "tools"
+category = "AI Tool"
 description = "AI-powered code editor integration for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
